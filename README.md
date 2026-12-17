@@ -1,29 +1,32 @@
-# Python Practical Repository
+# Python Practical Assignment
 
 **Name:** A. Poojitha  
-**ERP ID:** [RU-25-10001]  
+**ERP ID:** RU-25-10001 
 **Course:** B.Tech – CSE (AI & ML)
 
-## Practical Questions Attempted
+## Questions Attempted
 
-| Unit | Question Numbers |
-|---|---|
-| Unit 1 | Q1, Q2 |
-| Unit 2 | Q1, Q2 |
-| Unit 3 | Q1, Q2 |
-| Unit 4 | Q1, Q2 |
-| Unit 5 | Q1, Q2 |
+| Unit | Question 1 | Question 2 |
+|---|---|---|
+| Unit 1 | Q1 – Menu-Driven Number Theory & Pattern Suite      | Q2 – Text Forensics & Password Policy Auditor |
+| Unit 2 | Q1 – Modular Retail Inventory & Billing System      | Q2 – Functional Data Pipeline & Recursive Toolkit |
+| Unit 3 | Q1 – Multi-Account Banking Application              | Q2 – University Employee & Payroll System |
+| Unit 4 | Q1 – Multi-File Log Analyzer & Report Generator     | Q2 – Structured Data ETL Pipeline (CSV → JSON & XML) |
+| Unit 5 | Q1 – End-to-End Sales Data Cleaning & Aggregation   | Q2 – Multi-Chart Student Performance Report |
 
-## Repository Structure
+## Folder Structure
 
-- Unit-1/
-- Unit-2/
-- Unit-3/
-- Unit-4/
-- Unit-5/
+- `Unit_1/` – Unit 1 Python programs
+- `Unit_2/` – Unit 2 Python programs and required module
+- `Unit_3/` – Unit 3 Python programs
+- `Unit_4/` – Unit 4 Python programs and required data/output files
+- `Unit_5/` – Unit 5 Python programs and generated charts
 
-Each folder contains two Python practical programs and their required output files.
+## Technologies Used
 
-**Language:** Python
+- Python
+- Pandas
+- Matplotlib
+- CSV, JSON and XML
 
 **Submission:** Python Practical Assignment – 2026
